@@ -2,6 +2,22 @@
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-22
+
+### Security
+
+- **Issue summary workflow**: the AI response, which is derived from untrusted issue text, is now passed to `gh issue comment` through an environment variable instead of being interpolated into the shell script, closing a command-injection path via prompt injection.
+- **`serde_json` raised to 1.0.157**, fixing RUSTSEC-2026-0649, RUSTSEC-2026-0650, and RUSTSEC-2026-0659; the previous minimum version still allowed affected releases.
+
+### Changed
+
+- **Dependencies updated to their latest releases**: `tokio` 1.55, `serde` 1.0.230, `tar` 0.4.47, `zip` 9.10, `sha2` 0.11.3, and Three.js 0.188 in the web UI.
+- `zip` is now a Windows-only dependency (only the Windows updater uses it).
+
+### Removed
+
+- Unused `futures` dependency.
+
 ## [1.6.0] - 2026-11-17
 
 ### Added

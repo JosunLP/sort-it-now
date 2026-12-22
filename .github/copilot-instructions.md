@@ -365,8 +365,8 @@ function dimsAlmostEqual(a, b, epsilon = EPSILON_DEDUPLICATION) {
 ### Three.js Setup
 
 ```javascript
-import * as THREE from 'https://esm.sh/three@0.163.0';
-import { OrbitControls } from 'https://esm.sh/three@0.163.0/examples/jsm/controls/OrbitControls.js';
+import * as THREE from 'https://esm.sh/three@0.188.0';
+import { OrbitControls } from 'https://esm.sh/three@0.188.0/examples/jsm/controls/OrbitControls.js';
 
 // Core functions
 clearScene(); // Removes all Meshes/LineSegments
