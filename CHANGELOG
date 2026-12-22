@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Security
+
+- **Issue summary workflow**: the AI response, which is derived from untrusted issue text, is now passed to `gh issue comment` through an environment variable instead of being interpolated into the shell script, closing a command-injection path via prompt injection.
+
 ## [1.6.0] - 2026-11-17
 
 ### Added
