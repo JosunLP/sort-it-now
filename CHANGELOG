@@ -4,6 +4,7 @@
 
 ### Security
 
+- **Issue summary workflow**: the AI response, which is derived from untrusted issue text, is now passed to `gh issue comment` through an environment variable instead of being interpolated into the shell script, closing a command-injection path via prompt injection.
 - **`serde_json` raised to 1.0.157**, fixing RUSTSEC-2026-0649, RUSTSEC-2026-0650, and RUSTSEC-2026-0659; the previous minimum version still allowed affected releases.
 
 ### Changed
